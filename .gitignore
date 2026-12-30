@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+*.dSYM
+
+# 构建产物
+/build
+*.app
+*.o
+*.icns
+*.iconset
