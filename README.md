@@ -45,3 +45,7 @@ macOS 小工具：以编程方式触发系统听写（Fn+Space）。
 | `make_icon.m` | 应用图标生成器（AppKit 绘制 → iconset → icns） |
 | `Info.plist` | Bundle 配置 |
 | `build.sh` | 构建与签名脚本 |
+
+## 许可证
+
+[MIT](LICENSE)
